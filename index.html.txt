@@ -1,0 +1,13 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>InduraTrack</title>
+</head>
+<body>
+<h1>InduraTrack App Running</h1>
+<p>If you see this the deployment works.</p>
+</body>
+</html>
